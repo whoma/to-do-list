@@ -1,20 +1,21 @@
 {
-  "name": "vdom",
+  "name": "react-todo-list",
   "version": "1.0.0",
-  "description": "",
+  "description": "A React Todo List Application",
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "build": "esbuild src/index.js --bundle --outfile=www/dist/out.js",
+    "build": "esbuild src/index.jsx --bundle --outfile=www/dist/out.js --loader:.jsx=jsx",
     "watch": "yarn build --watch",
     "start": "esbuild --servedir=www",
     "dev": "node esbuild.config.js -w"
   },
-  "keywords": [],
+  "keywords": ["react", "todo"],
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "snabbdom": "^3.1.0"
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
   },
   "devDependencies": {
     "esbuild": "^0.13.15",
